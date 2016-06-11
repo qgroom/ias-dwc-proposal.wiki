@@ -4,13 +4,16 @@ Contributors: Robert Guralnick, Donald Hobern; Melodie McGeoch; Chuck Miller; Gi
 
 ### Specifics of the proposal
 Q: Should "origin" be subcategorised into before and after 1500?
+
 A: This is an novel addition to the IUCN vocabulary for "origin", but it does make the "origin" vocabulary consistent with the IUCN terms for occurrenceStatus which also has the distinction of "Extinct (post 1500)"([http://s3.amazonaws.com/wiki_docs/Presence,%20Seasonal%20and%20Origin%20Attributes%20for%20Species%20Ranges.pdf](http://s3.amazonaws.com/wiki_docs/Presence,%20Seasonal%20and%20Origin%20Attributes%20for%20Species%20Ranges.pdf).
 For some parts of the world this is more useful, but 1500 marks the beginning of the modern era and is a possible start date for the Anthropocene.
 
 Q: Including absence in DwC could lead to inclusion of many unnecessary absence records in GBIF.
+
 A: The change to the vocabulary of occurrenceStatus removes the term absent from the controlled vocabulary, so it should improve the situation.
 
 Q: the hierarchical vocabulary in establishmentMeans is a questionmark?
+
 A: this pathway vocabulary seems popular with other invasive species biologists, but flat files are not ideal for hierarchical vocabularies. Nevertheless, I don't see major problems in this case.
 
 ### Other initiatives
