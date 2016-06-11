@@ -1,6 +1,6 @@
 This is a summary of key points from the discussion of this IAS proposal on the tdwg-content mailing list and elsewhere.
 
-Contributors: Robert Guralnick, Donald Hobern; Melodie McGeoch; Chuck Miller; Gil Nelson; Francisco Pando; Tim Robinson and Annie Simpson.
+Contributors: Robert Guralnick, Donald Hobern; Melodie McGeoch; Chuck Miller; Gil Nelson; Francisco Pando; Tim Robinson, Annie Simpson and Ramona Walls.
 
 ### Specifics of the proposal
 Q: Should "origin" be subcategorised into before and after 1500?
