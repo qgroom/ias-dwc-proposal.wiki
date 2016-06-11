@@ -17,7 +17,7 @@ Q: the hierarchical vocabulary in establishmentMeans is a questionmark?
 A: this pathway vocabulary seems popular with other invasive species biologists, but flat files are not ideal for hierarchical vocabularies. Nevertheless, I don't see major problems in this case.
 
 ### Other initiatives
-The Global Invasive Species Information Network (GISIN) has worked for several years on standards, vocabularies for IAS data. This can be browsed at [http://www.gisin.org/cwis438/websites/GISINDirectory/Tech/Protocol_Home.php?WebSiteID=4](http://www.gisin.org/cwis438/websites/GISINDirectory/Tech/Protocol_Home.php?WebSiteID=4)
+The Global Invasive Species Information Network (GISIN) has worked for several years on standards and vocabularies for IAS data. This can be browsed at [http://www.gisin.org/cwis438/websites/GISINDirectory/Tech/Protocol_Home.php?WebSiteID=4](http://www.gisin.org/cwis438/websites/GISINDirectory/Tech/Protocol_Home.php?WebSiteID=4)
 Regarding this proposal the section on species occurence is relevant [http://tools.gbif.org/dwca-validator/extension.do?id=http://www.gisin.org/IASProfile/SpeciesStatus](http://tools.gbif.org/dwca-validator/extension.do?id=http://www.gisin.org/IASProfile/SpeciesStatus)
 
 [PlinianCore](https://github.com/PlinianCore) is working on standards suitable for describing IAS data.
