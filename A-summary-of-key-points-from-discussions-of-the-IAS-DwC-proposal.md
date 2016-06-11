@@ -1,10 +1,10 @@
 This is a summary of key points from the discussion of this IAS proposal on the tdwg-content mailing list and elsewhere.
 
-Contributors: Donald Hobern; Melodie McGeoch; Chuck Miller; Gil Nelson; Francisco Pando; Tim Robinson and Annie Simpson.
+Contributors: Robert Guralnick, Donald Hobern; Melodie McGeoch; Chuck Miller; Gil Nelson; Francisco Pando; Tim Robinson and Annie Simpson.
 
 ## Specifics of the proposal
 Q: Should "origin" be subcategorised into before and after 1500?
-A: This is an novel addition to the IUCN vocabulary for "origin", but it does make the "origin" vocabulary consistent with the IUCN terms for occurrenceStatus which also has the distinction of "Extinct (post 1500)"(http://s3.amazonaws.com/wiki_docs/Presence,%20Seasonal%20and%20Origin%20Attributes%20for%20Species%20Ranges.pdf)
+A: This is an novel addition to the IUCN vocabulary for "origin", but it does make the "origin" vocabulary consistent with the IUCN terms for occurrenceStatus which also has the distinction of "Extinct (post 1500)"([http://s3.amazonaws.com/wiki_docs/Presence,%20Seasonal%20and%20Origin%20Attributes%20for%20Species%20Ranges.pdf](http://s3.amazonaws.com/wiki_docs/Presence,%20Seasonal%20and%20Origin%20Attributes%20for%20Species%20Ranges.pdf)
 
 Q: Including absence in DwC could lead to inclusion of billion of unnecessary absence records in GBIF.
 A: The change to the vocabulary of occurrenceStatus actually removes the term absent from the controlled vocabulary, so it should improve the situation.
