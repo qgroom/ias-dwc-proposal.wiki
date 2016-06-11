@@ -27,15 +27,15 @@ and status is here [http://rs.gbif.org/sandbox/vocabulary/issg/status.xml](http:
 Also should align the vocabulary with the Essential Biodiversity Variable initiative ([http://geobon.org/essential-biodiversity-variables/what-are-ebvs/](http://geobon.org/essential-biodiversity-variables/what-are-ebvs/)), ([www.invasionevs.com](www.invasionevs.com)).
 ### Requirement for change
 There is a need to demonstrating that there is a community and use cases that need these changes.
-There are use cases involving the calculation of essential variables for invasion monitoring; red-listing; horizon scanning for potential invasions and early warning of invasions.
+There are uses involving the calculation of essential variables for invasion monitoring; red-listing; horizon scanning for potential invasions and early warning of invasions.
 For example, the Florida Exotic Pest Plant Council needs to know how plant has become established and whether is displacing native flora to list a plant species as invasive.
-The context of terms and vocabularies
+###The context of terms and vocabularies
 It is important to distinguish the usages of these terms for different purposes. They have, often subtlety, different meanings when used in the context of individual observations; regional checklists and species descriptions. It may be useful to explain these differences in the DwC documentation.
 ### Darwin Core and controlled vocabularies
-There is uncertainty, a lack of clarity and concerns about imposing controlled vocabularies for DwC terms. This is a general issue for the whole of DwC. Clearly, automation, aggregation and clarity are improved by further standardization. However, imposing limitations might restrict the use of DwC, stifle innovation and reduce its flexibility. The flexible use of controlled vocabularies also has the advantage that the DwC terms can remain more stable.
+There is uncertainty, a lack of clarity and concerns about imposing controlled vocabularies for DwC terms. This is a general issue for the whole of DwC. Clearly, automation, aggregation and clarity are improved by further standardisation. However, imposing limitations might restrict the use of DwC, stifle innovation and reduce its flexibility. The flexible use of controlled vocabularies also has the advantage that the DwC terms can remain more stable.
 
-A possible way to improve the situation would be to add use-case-based standard vocabularies. This is what applecore is trying to achieve as DwC guidelines specifically for herbaria ([https://github.com/tdwg/applecore](https://github.com/tdwg/applecore)).
+A possible way to improve the situation would be to add use-case-based standard vocabularies. This is what AppleCore is trying to achieve as DwC guidelines specifically for herbaria ([https://github.com/tdwg/applecore](https://github.com/tdwg/applecore)).
 
-The BCO is also a way of testing vocabularies within and across domains, though lack of maintenance resources is a problem.
+The [Biological Collections Ontology](http://www.ontobee.org/ontology/BCO) (BCO) is also a way of testing vocabularies within and across domains, though lack of maintenance resources is a problem.
 
-Which set of DwC fields could we consider “core” so that we can standardize them to everyone’s benefit?
+Which set of DwC fields could we consider “core” so that we can standardise them to everyone’s benefit?
