@@ -1,6 +1,6 @@
 This is a summary of key points from the discussion of this IAS proposal on the tdwg-content mailing list and elsewhere.
 
-Contributors: Robert Guralnick, Donald Hobern; Melodie McGeoch; Chuck Miller; Gil Nelson; Francisco Pando; Tim Robinson, Annie Simpson and Ramona Walls.
+Contributors: Robert Guralnick, Donald Hobern; Melodie McGeoch; Chuck Miller; Gil Nelson; Francisco Pando; Tim Robinson, Annie Simpson, Ramona Walls and John Wilson.
 
 ### Specifics of the proposal
 Q: Should "origin" be subcategorised into before and after 1500?
@@ -15,6 +15,10 @@ A: The change to the vocabulary of occurrenceStatus removes the term absent from
 Q: the hierarchical vocabulary in establishmentMeans is a questionmark?
 
 A: this pathway vocabulary seems popular with other invasive species biologists, but flat files are not ideal for hierarchical vocabularies. Nevertheless, I don't see major problems in this case.
+
+Q: The term "establishmentMeans" is problematic in the sense that the word established is synonymous naturalised in invasion science, e.g. Richardson et al. 2000 doi: 10.1046/j.1472-4642.2000.00083.x, and Fig. 1 in Blackburn et al. 2011 doi: 10.1016/j.tree.2011.03.023.
+
+A: Yes, this is unfortunate. The alternative would be to deprecate establishmentMeans and create a new field, such as introductionMeans.
 
 ### Other initiatives
 The Global Invasive Species Information Network (GISIN) has worked for several years on standards and vocabularies for IAS data. This can be browsed at [http://www.gisin.org/cwis438/websites/GISINDirectory/Tech/Protocol_Home.php?WebSiteID=4](http://www.gisin.org/cwis438/websites/GISINDirectory/Tech/Protocol_Home.php?WebSiteID=4)
