@@ -21,8 +21,8 @@ Q: The term "establishmentMeans" is problematic in the sense that the word estab
 A: Yes, this is unfortunate. The alternative would be to deprecate establishmentMeans and create a new field, such as introductionMeans.
 
 ### Other initiatives
-The Global Invasive Species Information Network (GISIN) has worked for several years on standards and vocabularies for IAS data. This can be browsed at [http://www.gisin.org/cwis438/websites/GISINDirectory/Tech/Protocol_Home.php?WebSiteID=4](http://www.gisin.org/cwis438/websites/GISINDirectory/Tech/Protocol_Home.php?WebSiteID=4)
-Regarding this proposal the section on species occurence is relevant [http://tools.gbif.org/dwca-validator/extension.do?id=http://www.gisin.org/IASProfile/SpeciesStatus](http://tools.gbif.org/dwca-validator/extension.do?id=http://www.gisin.org/IASProfile/SpeciesStatus)
+The Global Invasive Species Information Network (GISIN) has worked for several years on standards and vocabularies for IAS data. This can be browsed at http://ibis-live1.nrel.colostate.edu/cwis438/websites/GISINDirectory/Tech/Protocol_Home.php?WebSiteID=4
+Regarding this proposal the section on species occurrence is relevant http://tools.gbif.org/dwca-validator/extension.do?id=http://www.gisin.org/IASProfile/SpeciesStatus
 
 [PlinianCore](https://github.com/PlinianCore) is working on standards suitable for describing IAS data.
 
