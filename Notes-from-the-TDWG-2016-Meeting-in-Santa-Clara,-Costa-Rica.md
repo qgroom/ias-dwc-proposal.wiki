@@ -9,7 +9,9 @@ The framework of Blackburn et al. (2011) was mentioned as a possible solution, t
 
 The changes to dwc:establishmentMeans were controversial, because although the definition has not changed in the proposal, the usage has changed considerably. As Darwin Core currently doesn’t have versioning it will be confusing to use the same identifier for what is effect a very different meaning for `dwc:establishmentMeans`. The recommendation from the workshop was that the proposal gets reviewed at by the TDWG Technical Architecture Group, particular with respect to whether `dwc:establishmentMeans` should be deprecated in favour of a `dwc:pathway` term.
 
-The issue of completing `dwc:establishmentMeans` for native plants was raised. Leaving a blank is unsatisfactory. It was proposed, without decent, to add “natural dispersal” to the vocabulary.
+The issue of completing `dwc:establishmentMeans` for native plants was raised. Leaving a blank is unsatisfactory. It was proposed, without decent, to add “natural dispersal” to the vocabulary. It was also suggested that the term ‘unknown’ is added to each of the vocabularies.
+
+Several attendees suggested that it would be useful to have examples of how to use the new `dwc:establishmentMeans` vocabulary in the context of real data. Also, there need to be guidelines on how to use the vocabulary in the context of point observations and checklists.
 
 ### Other points that were raised
 `dwc:organismScope` could be used more widely to express the scope of an observation, particularly when it referred to checklists that cover an areas and/or time span.
