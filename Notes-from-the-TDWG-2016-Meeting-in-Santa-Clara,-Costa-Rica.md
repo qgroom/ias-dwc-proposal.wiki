@@ -7,7 +7,13 @@ The issue of the degree of establishment came up several time. Users need help d
 
 The framework of Blackburn et al. (2011) was mentioned as a possible solution, though this is currently not part of the original proposal. It is a hierarchical framework to describe how well establish an organism is. Another solution was to have a flag "for distribution" in Darwin Core that indicates to the user that the observation can be used for species distribution modelling.
 
-The changes to dwc:establishmentMeans were controversial, because although the definition has not changed in the proposal, the usage has changed considerably. As Darwin Core currently doesn’t have versioning it will be confusing to use the same identifier for what is effect a very different meaning for dwc:establishmentMeans. The recommendation from the workshop was that the proposal gets reviewed at by the TDWG Technical Architecture Group, particular with respect to whether dwc:establishmentMeans should be deprecated in favour of a dwc:pathway term.
+The changes to dwc:establishmentMeans were controversial, because although the definition has not changed in the proposal, the usage has changed considerably. As Darwin Core currently doesn’t have versioning it will be confusing to use the same identifier for what is effect a very different meaning for dwc:establishmentMeans. The recommendation from the workshop was that the proposal gets reviewed at by the TDWG Technical Architecture Group, particular with respect to whether `dwc:establishmentMeans` should be deprecated in favour of a dwc:pathway term.
+
+The issue of completing dwc:establishmentMeans for native plants was raised. Leaving a blank is unsatisfactory. It was proposed, without decent, to add “natural dispersal” to the vocabulary.
+
+### Other points that were raised
+dwc:organismScope could be used more widely to express the scope of an observation, particularly when it referred to checklists that cover an areas and/or time span.
+
 
 ### References
 Blackburn, T. M., Pyšek, P., Bacher, S., Carlton, J. T., Duncan, R. P., Jarošík, V., ... & Richardson, D. M. (2011). A proposed unified framework for biological invasions. _Trends in ecology & evolution_, **26(7)**, 333-339. [http://doi.org/10.1016/j.tree.2011.03.023](http://doi.org/10.1016/j.tree.2011.03.023)
