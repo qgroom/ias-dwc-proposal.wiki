@@ -1,5 +1,5 @@
 These are notes on the Darwin Core session held on Wednesday December 7, 2016 at the TDWG 2016 Annual Conference, held at the Instituto Tecnologica de Costa Rica (TEC) and the Instituto Nacional de Biodiversidad (INBio) in Santa Clara de San Carlos, Alajuela.
-[A video recording of the workshop is available at this link](http://idigbio.adobeconnect.com/p8kg71hjqp2/)
+[A video recording of the workshop is available at this link](http://idigbio.adobeconnect.com/p8kg71hjqp2/). The presentation give at the workshop is [here](ias-dwc-proposal/Darwin Core proposals to support alien species research (1).pdf)
 
 There was a discussion of the nature of an occurrence. With regards to the terms in the proposal as one person put it “What is this a property of?”. The general consensus was that an occurrence is not such a clean concept as a observation in space and time. It encompasses a range of types of observations, including checklists that include observations made over a spatial extent and a period of time. An occurence may be observations of a single individual, but also of groups of individuals or a population. This means that some DwC terms have different meanings and usages depending on the context of the observation.
 
