@@ -3,16 +3,16 @@ These are notes on the Darwin Core session held on Wednesday December 7, 2016 at
 
 There was a discussion of the nature of an occurrence. As one person put it “What is this a property of?” referring to occurenceStatus. The general consensus was that an occurrence is not such a clean concept as a observation in space and time. It encompasses a range of type of observations, including checklists that include observations made over a spatial extent and a period of time. They may be observations of a single individual, but also of groups of individuals and populations. This means that some DwC terms have different meanings and usages depending on the context of the observation.
 
-The issue of the degree of establishment came up several time. Users need help determining if an observation should be used in species distribution modelling, particularly if that observation is from a living collection, such as a zoo or a garden. This information is sometimes indicated in dwc:basisOfRecord and at other times in dwc:establishmentMeans. By restricting the usage of dwc:establishmentMeans to introduction pathway it limits the ability of Darwin Core for expressing the degree of establishment of an alien organism. 
+The issue of the degree of establishment came up several time. Users need help determining if an observation should be used in species distribution modelling, particularly if that observation is from a living collection, such as a zoo or a garden. This information is sometimes indicated in `dwc:basisOfRecord` and at other times in `dwc:establishmentMeans`. By restricting the usage of `dwc:establishmentMeans` to introduction pathway it limits the ability of Darwin Core for expressing the degree of establishment of an alien organism. 
 
 The framework of Blackburn et al. (2011) was mentioned as a possible solution, though this is currently not part of the original proposal. It is a hierarchical framework to describe how well establish an organism is. Another solution was to have a flag "for distribution" in Darwin Core that indicates to the user that the observation can be used for species distribution modelling.
 
-The changes to dwc:establishmentMeans were controversial, because although the definition has not changed in the proposal, the usage has changed considerably. As Darwin Core currently doesn’t have versioning it will be confusing to use the same identifier for what is effect a very different meaning for dwc:establishmentMeans. The recommendation from the workshop was that the proposal gets reviewed at by the TDWG Technical Architecture Group, particular with respect to whether `dwc:establishmentMeans` should be deprecated in favour of a dwc:pathway term.
+The changes to dwc:establishmentMeans were controversial, because although the definition has not changed in the proposal, the usage has changed considerably. As Darwin Core currently doesn’t have versioning it will be confusing to use the same identifier for what is effect a very different meaning for `dwc:establishmentMeans`. The recommendation from the workshop was that the proposal gets reviewed at by the TDWG Technical Architecture Group, particular with respect to whether `dwc:establishmentMeans` should be deprecated in favour of a `dwc:pathway` term.
 
-The issue of completing dwc:establishmentMeans for native plants was raised. Leaving a blank is unsatisfactory. It was proposed, without decent, to add “natural dispersal” to the vocabulary.
+The issue of completing `dwc:establishmentMeans` for native plants was raised. Leaving a blank is unsatisfactory. It was proposed, without decent, to add “natural dispersal” to the vocabulary.
 
 ### Other points that were raised
-dwc:organismScope could be used more widely to express the scope of an observation, particularly when it referred to checklists that cover an areas and/or time span.
+`dwc:organismScope` could be used more widely to express the scope of an observation, particularly when it referred to checklists that cover an areas and/or time span.
 
 
 ### References
