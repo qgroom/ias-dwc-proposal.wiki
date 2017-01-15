@@ -1,3 +1,3 @@
 * [A summary of key points from discussions of the IAS DwC proposal](A summary of key points from discussions of the IAS DwC proposal)
 * [Comments related to the Global Invasive Species Information Network](Comments related to the Global Invasive Species Information Network)
-* [Notes for the Darwin Core workshop at TDWG  2016](https://github.com/qgroom/ias-dwc-proposal/wiki/Notes-from-the-TDWG-2016-Meeting-in-Santa-Clara,-Costa-Rica)
+* [Notes from the Darwin Core workshop at TDWG  2016](https://github.com/qgroom/ias-dwc-proposal/wiki/Notes-from-the-TDWG-2016-Meeting-in-Santa-Clara,-Costa-Rica)
